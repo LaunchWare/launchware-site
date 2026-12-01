@@ -16,10 +16,10 @@ export const Resources = () => {
             <iframe
               src="https://www.youtube.com/embed/5aX6VcNmlqE"
               title="LaunchWare&#39;s Product Requirements Document (PRD) Template Walkthrough"
-              frameborder="0"
+              frameBorder="0"
               allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              referrerpolicy="strict-origin-when-cross-origin"
-              allowfullscreen
+              referrerPolicy="strict-origin-when-cross-origin"
+              allowFullScreen
             ></iframe>
           </div>
         </div>
